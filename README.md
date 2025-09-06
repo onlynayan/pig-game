@@ -2,6 +2,10 @@
 
 A modern, interactive, and visually enhanced implementation of the classic "Pig Dice Game" built using **HTML**, **CSS**, and **JavaScript**. This project features modal-based UI, player name customization, keyboard controls, high score tracking, and engaging dice animations — all stored locally for a persistent experience.
 
+## 🔗 Live Demo
+
+🎮 [Play Pig Game on Netlify](https://pig-rollz.netlify.app)
+
 ## 🧠 Game Rules
 
 - Two players take turns.
@@ -9,7 +13,7 @@ A modern, interactive, and visually enhanced implementation of the classic "Pig 
   - If the dice shows a number other than 1, that number is added to the **current score**.
   - If the dice shows a 1, the **current score resets**, and the turn passes to the other player.
 - A player can choose to **Hold**:
-  - Their current score is added to the **total score**.
+  - Their current score is added to the **total score**
   - Then the turn passes to the next player.
 - First player to reach or exceed the **target win score** (default 20, customizable) **wins**.
 
